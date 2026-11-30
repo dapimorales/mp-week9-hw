@@ -1,9 +1,9 @@
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/material.dart';
-import 'package:mp_week9_hw/firebase_options.dart';
-import 'package:mp_week9_hw/notification_service.dart';
-import 'package:mp_week9_hw/widgets/auth_wrapper.dart';
+import 'package:mp_week9/firebase_options.dart';
+import 'package:mp_week9/notification_service.dart';
+import 'package:mp_week9/widgets/auth_wrapper.dart';
 
 void main() async {
   WidgetsFlutterBinding.ensureInitialized();

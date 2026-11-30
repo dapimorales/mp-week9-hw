@@ -1,7 +1,7 @@
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
-import 'package:mp_week9_hw/fcm_token_card.dart';
-import 'package:mp_week9_hw/notification_service.dart';
+import 'package:mp_week9/fcm_token_card.dart';
+import 'package:mp_week9/notification_service.dart';
 
 class UserInfoScreen extends StatelessWidget {
   final User user;
