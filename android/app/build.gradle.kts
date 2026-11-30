@@ -7,7 +7,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.mp_week9_hw"
+    namespace = "com.example.mp_week9"
     compileSdk = 37
     ndkVersion = flutter.ndkVersion
 
