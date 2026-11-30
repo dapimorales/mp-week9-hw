@@ -133,4 +133,14 @@ class NotificationService {
       WidgetsBinding.instance.addPostFrameCallback((_) => push());
     }
   }
+
+  static Future<void> subscribeTopic(String topic) async {
+    await _messaging.subscribeToTopic(topic);
+    debugPrint('[FCM] Subscribed ke topic: $topic');
+  }
+
+  static Future<void> unsubscribeTopic(String topic) async {
+    await _messaging.unsubscribeFromTopic(topic);
+    debugPrint('[FCM] Unsubscribed dari topic: $topic');
+  }
 }
