@@ -5,6 +5,7 @@ import 'package:mp_week9/firebase_options.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:mp_week9/notification_service.dart';
 import 'package:mp_week9/screens/dashboard_screen.dart';
+import 'package:mp_week9/widgets/auth_wrapper.dart';
 
 
 
@@ -32,7 +33,7 @@ class MyApp extends StatelessWidget {
       theme: ThemeData(
         primarySwatch: Colors.blue,
       ),
-      home: const auth_wrapper(),
+      home: const AuthWrapper(),
     );
   }
 }
